@@ -27,19 +27,19 @@ MACHINES = [
     ("VM-08", "Arcade B",        "urban_arcade",      0.13, 0.30, 1.8),
 ]
 
-PRICES = [(dt.date(2025, 8, 1), 800), (dt.date(2026, 7, 1), 860)]
+PRICES = [(dt.date(2025, 8, 1), 800), (dt.date(2026, 3, 1), 860)]
 
 # lessor, machine, method, rate, per_visit, visits, monthly_fixed, note
 CONTRACTS = [
-    ("LESSOR-01", "VM-06", "rate", 0.15, 0, 0, 0, ""),
-    ("LESSOR-02", "VM-05", "rate", 0.15, 0, 0, 0, ""),
-    ("LESSOR-03", "VM-05", "rate", 0.08, 0, 0, 0, "卸分も同率"),
-    ("LESSOR-04", "VM-01", "rate", 0.15, 0, 0, 0, ""),
-    ("LESSOR-05", "VM-08", "rate", 0.13, 0, 0, 0, ""),
-    ("LESSOR-06", "VM-02", "rate", 0.10, 0, 0, 0, ""),
-    ("LESSOR-07", "VM-07", "rate", 0.10, 0, 0, 0, "旧ファイルは合計を手打ちで上書きしていた"),
-    ("LESSOR-08", "VM-05", "cash_handover", 0, 3000, 21, 0, "回数は補充日ベース（要確認）"),
-    ("LESSOR-09", "VM-04", "cash_handover", 0, 3300, 21, 22000, "月額はストッカー保管費"),
+    ("LESSOR-01", "VM-06", "rate", 0.12, 0, 0, 0, ""),
+    ("LESSOR-02", "VM-05", "rate", 0.12, 0, 0, 0, ""),
+    ("LESSOR-03", "VM-05", "rate", 0.06, 0, 0, 0, "別チャネル分も同率"),
+    ("LESSOR-04", "VM-01", "rate", 0.14, 0, 0, 0, ""),
+    ("LESSOR-05", "VM-08", "rate", 0.09, 0, 0, 0, ""),
+    ("LESSOR-06", "VM-02", "rate", 0.11, 0, 0, 0, ""),
+    ("LESSOR-07", "VM-07", "rate", 0.07, 0, 0, 0, "旧ファイルは合計を手打ちで上書きしていた"),
+    ("LESSOR-08", "VM-05", "cash_handover", 0, 2500, 18, 0, "回数は補充日ベース（要確認）"),
+    ("LESSOR-09", "VM-04", "cash_handover", 0, 2800, 18, 15000, "月額はストッカー保管費"),
     ("LESSOR-10", "VM-03", "unknown", 0, 0, 0, 0, "旧ファイルが #REF! で計算不成立。契約条件が復元できない"),
 ]
 

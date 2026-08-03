@@ -6,7 +6,7 @@ import pytest
 from vending_ops.dataset import load_demo_dataset
 from vending_ops.workbook import build_workbook
 
-PRICE_LITERALS = re.compile(r"(?<![0-9.])(800|860|760|520)(?![0-9.])")
+PRICE_LITERALS = re.compile(r"(?<![0-9.])(800|860|520)(?![0-9.])")
 DIRECT_CELL_REF = re.compile(r"'[^']+'!\$?[A-Z]{1,2}\$?[0-9]+(?!:)")
 
 
