@@ -1,0 +1,11 @@
+lessor,machine_code,method,rate,per_visit,visits,monthly_fixed,note
+LESSOR-01,VM-06,rate,0.15,0,0,0,
+LESSOR-02,VM-05,rate,0.15,0,0,0,
+LESSOR-03,VM-05,rate,0.08,0,0,0,卸分も同率
+LESSOR-04,VM-01,rate,0.15,0,0,0,
+LESSOR-05,VM-08,rate,0.13,0,0,0,
+LESSOR-06,VM-02,rate,0.1,0,0,0,
+LESSOR-07,VM-07,rate,0.1,0,0,0,旧ファイルは合計を手打ちで上書きしていた
+LESSOR-08,VM-05,cash_handover,0,3000,21,0,回数は補充日ベース（要確認）
+LESSOR-09,VM-04,cash_handover,0,3300,21,22000,月額はストッカー保管費
+LESSOR-10,VM-03,unknown,0,0,0,0,旧ファイルが #REF! で計算不成立。契約条件が復元できない

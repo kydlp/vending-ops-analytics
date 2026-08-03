@@ -1,0 +1,9 @@
+code,label,location_type,lanes,tiers
+VM-01,Arcade A,urban_arcade,10,10
+VM-02,Transit Mall,commuter_mall,10,10
+VM-03,Night District,nightlife_street,10,10
+VM-04,Tourist Street,tourist_district,10,10
+VM-05,Regional Mall,regional_mall,10,10
+VM-06,Station Store,terminal_station,10,10
+VM-07,Suburban Mall,suburban_mall,10,10
+VM-08,Arcade B,urban_arcade,10,10
